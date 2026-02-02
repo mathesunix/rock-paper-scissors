@@ -1,1 +1,1 @@
-# rock-paper-scissors
+this is a project to test basic javascript skills
