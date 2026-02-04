@@ -13,3 +13,7 @@ function getComputerChoice() {
         return "scissors";
     }
 }
+
+function getHumanChoice() {
+    return prompt("Choose rock, paper os scissors!");
+}
