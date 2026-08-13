@@ -32,55 +32,64 @@ function playGame() {
     function playRound(humanChoice, computerChoice) {
         if (humanChoice == "rock") {
             if (computerChoice == "rock") {
-                roundResultText.textContent = "It's a tie!";
+                roundResultText.textContent = "Round result: it's a tie!";
             } else if (computerChoice == "paper") {
-                roundResultText.textContent = "You lose! Paper beats rock";
+                roundResultText.textContent =
+                    "Round result: you lose! Paper beats rock";
                 computerScore++;
-                computerScoreText.textContent = "Computer score: " +
-                    computerScore;
+                computerScoreText.textContent =
+                    "Computer score: " + computerScore;
             } else {
-                roundResultText.textContent = "You win! Rock beats scissors";
+                roundResultText.textContent =
+                    "Round result: you win! Rock beats scissors";
                 humanScore++;
                 humanScoreText.textContent = "Your score: " + humanScore;
             }
         } else if (humanChoice == "paper") {
             if (computerChoice == "rock") {
-                roundResultText.textContent = "You win! Paper beats rock";
+                roundResultText.textContent =
+                    "Round result: you win! Paper beats rock";
                 humanScore++;
                 humanScoreText.textContent = "Your score: " + humanScore;
             } else if (computerChoice == "paper") {
-                roundResultText.textContent = "It's a tie!";
+                roundResultText.textContent = "Round result: it's a tie!";
             } else {
-                roundResultText.textContent = "You lose! Scissors beats paper";
+                roundResultText.textContent =
+                    "Round result: you lose! Scissors beats paper";
                 computerScore++;
-                computerScoreText.textContent = "Computer score: " +
-                    computerScore;
+                computerScoreText.textContent =
+                    "Computer score: " + computerScore;
             }
         } else {
             if (computerChoice == "rock") {
-                roundResultText.textContent = "You lose! Rock beats scissors";
+                roundResultText.textContent =
+                    "Round result: you lose! Rock beats scissors";
                 computerScore++;
-                computerScoreText.textContent = "Computer score: " +
-                    computerScore;
+                computerScoreText.textContent =
+                    "Computer score: " + computerScore;
             } else if (computerChoice == "paper") {
-                roundResultText.textContent = "You win! Scissors beats paper";
+                roundResultText.textContent =
+                    "Round result: you win! Scissors beats paper";
                 humanScore++;
                 humanScoreText.textContent = "Your score: " + humanScore;
             } else {
-                roundResultText.textContent = "It's a tie!";
+                roundResultText.textContent = "Round result: it's a tie!";
             }
         }
 
         numberOfRounds++;
-        gameResultText.textContent = "";
+        gameResultText.textContent = "Game result: ";
 
         if (numberOfRounds >= 5) {
             if (humanScore == computerScore) {
-                gameResultText.textContent = "The game is over, it's a tie!";
+                gameResultText.textContent =
+                    "Game result: the game is over, it's a tie!";
             } else if (humanScore > computerScore) {
-                gameResultText.textContent = "The game is over, you win!";
+                gameResultText.textContent =
+                    "Game result: the game is over, you win!";
             } else {
-                gameResultText.textContent = "The game is over, you lose!";
+                gameResultText.textContent =
+                    "Game result: the game is over, you lose!";
             }
         }
     }
